@@ -1,0 +1,11 @@
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    margin-left: 85px;
+    flex-grow: 1; /* Faz o conteúdo principal ocupar o espaço restante */
+    /* padding: 40px; */
+    border-radius: 12px;
+}
